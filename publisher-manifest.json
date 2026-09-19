@@ -1,0 +1,115 @@
+{
+  "version": 2,
+  "template_version": "ba56c49d796df3fbd899",
+  "page_size": 20,
+  "site_id": "14777b925f8bed9f5233a9e2",
+  "owner": "kqqdgcnucp",
+  "repo": "page-01f6ec59857ce31b52f8c28c",
+  "title": "SaySS",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "01f6ec59857ce31b52f8c28c",
+      "a": "SaySS",
+      "b": "clash verge官网",
+      "entity": "SaySS",
+      "brand": "SaySS",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "ab0add1cfbbfd10e5cb6e87009c5af9a169bc8bc4b11b2a6c19348ded691aa19",
+      "content": {
+        "primary_entity": "SaySS",
+        "keyword1": "SaySS",
+        "keyword2": "clash verge官网",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备系统选择客户端，桌面端、移动端与路由器各有对应版本。",
+          "AI_CLIENTS_TITLE": "按设备选择客户端",
+          "AI_CLOSING_TEXT": "根据设备数量与流量需求选定套餐，完成订阅配置即可开始使用。",
+          "AI_CLOSING_TITLE": "选好套餐，连接更顺畅",
+          "AI_DESCRIPTION": "，提供基础版、旗舰版与团队版三档订阅，覆盖 3 至 20 台设备在线需求。旗舰版含 IPLC 专线游戏加速优化，团队版支持企业定制路由。可按月或按年付费，年付更划算。",
+          "AI_FEATURES_INTRO": "从套餐选择到订阅配置，SaySS 围绕设备数量与使用周期提供清晰指引。",
+          "AI_FEATURES_TITLE": "核心特点",
+          "AI_FEATURE_TEXT_1": "基础版适合 3 台设备轻度使用，旗舰版覆盖 5 台设备与流媒体、游戏场景，团队版面向 20 台设备高流量需求。",
+          "AI_FEATURE_TEXT_2": "支持 Windows、macOS、Android、iOS 与路由器等多种客户端，按设备系统选择对应版本即可。",
+          "AI_FEATURE_TEXT_3": "月付灵活、年付更省，基础版年付 ¥150，旗舰版年付 ¥350，团队版年付 ¥850，可按使用周期自由选择。",
+          "AI_FEATURE_TITLE_1": "套餐分级清晰",
+          "AI_FEATURE_TITLE_2": "多端客户端选择",
+          "AI_FEATURE_TITLE_3": "周期灵活可选",
+          "AI_GUIDE_INTRO": "三步完成 SaySS 订阅配置，从选择服务到客户端导入，流程简单直接。",
+          "AI_GUIDE_TITLE": "使用步骤",
+          "AI_HERO_INTRO": "SaySS 提供多档海外加速订阅服务，按设备数量与流量需求划分基础版、旗舰版和团队版。搭配常用客户端配置订阅，满足个人、家庭与小团队的日常使用。",
+          "AI_HERO_SUBTITLE": "多档订阅，按需选择",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖 3 至 20 台设备",
+          "AI_HIGHLIGHT_2": "IPLC 专线游戏加速优化",
+          "AI_HIGHLIGHT_3": "月付年付灵活可选",
+          "AI_PLANS_INTRO": "基础版 ¥15/月含 100GB 流量，旗舰版 ¥35/月含 300GB 与 IPLC 专线，团队版 ¥85/月含 1000GB 及定制路由。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据设备数量与每月流量需求，在基础版、旗舰版和团队版之间选择合适套餐。",
+          "AI_STEP_TEXT_2": "确认设备系统与客户端兼容性，查看对应客户端的订阅导入说明。",
+          "AI_STEP_TEXT_3": "按照所选客户端文档完成订阅配置，即可在设备上使用 SaySS 服务。",
+          "AI_STEP_TITLE_1": "选择服务",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "SaySS 海外加速订阅",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "一个账号可以同时在几台设备登录？",
+          "AI_FAQ_ANSWER_1": "基础版允许 3 台设备同时在线，旗舰版 5 台，团队版 20 台。超出数量时，可在客户端退出其他设备后再连接。",
+          "AI_FAQ_QUESTION_2": "月付和年付有什么区别？",
+          "AI_FAQ_ANSWER_2": "两个周期内容一致，年付价格更低。基础版年付 ¥150，旗舰版 ¥350，团队版 ¥850，适合长期使用。",
+          "AI_FAQ_QUESTION_3": "流量用完后会怎样？",
+          "AI_FAQ_ANSWER_3": "每月流量按套餐额度提供，基础版 100GB、旗舰版 300GB、团队版 1000GB。当月用尽后，可升级套餐或等待下月重置。",
+          "AI_FAQ_QUESTION_4": "订阅如何在客户端导入？",
+          "AI_FAQ_ANSWER_4": "在所选客户端中找到订阅或配置导入入口，粘贴订阅地址并保存，然后选择节点连接。不同客户端步骤略有差异，可参照对应文档。",
+          "AI_FAQ_QUESTION_5": "可以在哪些系统上使用？",
+          "AI_FAQ_ANSWER_5": "常见桌面与移动系统均有对应客户端，按所用设备安装适配版本即可。使用前建议核对系统版本是否满足客户端要求。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "file_hashes": {
+    "index.html": "25c69e5ff76453c01cd6fa488cc5a4317d755b88ab7b312150d86cf15d592fb3",
+    "sitemap.xml": "c70889cab0130c80f706989fd08bd5aa07922ca562779dd9e3071e0bb293449b",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+  },
+  "revision": "7eb6fefaaa4344bb243ac1d67c539d0f3bdfa432d8729b70146f3b953b43c685"
+}
